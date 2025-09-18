@@ -18,7 +18,7 @@ namespace StockPriceSimulator
         };
 
     
-
+        // dummy change to check commnit messages
         
         
         static async Task Main(string[] args)
